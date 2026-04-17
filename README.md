@@ -12,7 +12,7 @@ The project demonstrates real-world backend architecture including authenticatio
 https://wanderlust-tqzm.onrender.com/listings
 
 📂 GitHub Repository
-https://github.com/Amit-1424/Wanderlust-airbnb-clone
+https://github.com/Musab0113/final-year-project.git
 
 ---
 
